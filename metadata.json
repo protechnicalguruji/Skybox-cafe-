@@ -1,0 +1,6 @@
+{
+  "name": "Skybox Cafe",
+  "description": "Premium rooftop stadium-view balcony cafe website in Gwalior featuring elegant dining and hassle-free WhatsApp reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
