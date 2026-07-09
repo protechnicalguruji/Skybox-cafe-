@@ -126,7 +126,6 @@ export default function App() {
           {/* Hero Landing */}
           <Hero
             onReserveClick={() => scrollToSection('#reservation')}
-            onGalleryClick={() => scrollToSection('#gallery')}
           />
 
           {/* Section Divider: Elegant Wave / Line */}
