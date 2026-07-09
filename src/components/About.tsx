@@ -94,7 +94,7 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2, duration: 0.6 }}
-              className="font-sans text-base sm:text-lg text-gray-700 leading-relaxed space-y-4 mb-6"
+              className="font-sans text-base sm:text-lg text-gray-700 leading-relaxed space-y-4 mb-8"
               id="about-description"
             >
               <p>
@@ -103,29 +103,6 @@ export default function About() {
               <p>
                 Whether you are organizing a romantic candlelit date, gathering with family, celebrating major birthdays, or seeking a quiet, breezy corner to work with an exceptional cup of hazelnut espresso, Skybox Cafe provides the perfect backdrop. Our curated global menu, comfortable plush seating, and highly customized services ensure that every single visit feels like a grand occasion.
               </p>
-            </motion.div>
-
-            {/* Editorial Link to Gallery */}
-            <motion.div
-              initial={{ opacity: 0, y: 15 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.25, duration: 0.6 }}
-              className="mb-8"
-            >
-              <button
-                onClick={() => {
-                  const gallerySection = document.querySelector('#gallery');
-                  if (gallerySection) {
-                    gallerySection.scrollIntoView({ behavior: 'smooth' });
-                  }
-                }}
-                className="inline-flex items-center gap-2 text-cafe-brown hover:text-cafe-lightbrown font-sans text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors group cursor-pointer"
-                id="about-gallery-link"
-              >
-                <span>View Ambience & Gallery</span>
-                <span className="transform group-hover:translate-x-1 transition-transform duration-300">→</span>
-              </button>
             </motion.div>
 
             {/* Stats/Counters grid */}
